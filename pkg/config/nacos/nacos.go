@@ -110,8 +110,8 @@ func LoadNacosConfig[T any](client config_client.IConfigClient, group, dataId st
 	}
 
 	content, err := client.GetConfig(vo.ConfigParam{
-		DataId: "test",
-		Group:  "REPO",
+		DataId: dataId,
+		Group:  group,
 	})
 	if err != nil {
 		return nil, err
